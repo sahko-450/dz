@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Форма входу</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:Arial, sans-serif;
+    }
+
+    body{
+        height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        background:linear-gradient(135deg,#4f46e5,#9333ea);
+    }
+
+    .login-box{
+        width:380px;
+        background:#fff;
+        padding:40px;
+        border-radius:20px;
+        box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    .login-box h2{
+        text-align:center;
+        margin-bottom:30px;
+        color:#333;
+    }
+
+    .input-box{
+        margin-bottom:20px;
+    }
+
+    .input-box label{
+        display:block;
+        margin-bottom:8px;
+        color:#555;
+        font-weight:bold;
+    }
+
+    .input-box input{
+        width:100%;
+        padding:14px;
+        border:1px solid #ccc;
+        border-radius:10px;
+        font-size:15px;
+        transition:0.3s;
+    }
+
+    .input-box input:focus{
+        border-color:#4f46e5;
+        outline:none;
+        box-shadow:0 0 6px rgba(79,70,229,0.4);
+    }
+
+    .options{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        margin-bottom:20px;
+        font-size:14px;
+    }
+
+    .options a{
+        text-decoration:none;
+        color:#4f46e5;
+    }
+
+    .btn{
+        width:100%;
+        padding:14px;
+        border:none;
+        border-radius:10px;
+        background:#4f46e5;
+        color:white;
+        font-size:17px;
+        cursor:pointer;
+        transition:0.3s;
+    }
+
+    .btn:hover{
+        background:#372fcf;
+    }
+
+    .register{
+        text-align:center;
+        margin-top:20px;
+        color:#666;
+    }
+
+    .register a{
+        color:#4f46e5;
+        text-decoration:none;
+        font-weight:bold;
+    }
+</style>
+</head>
+<body>
+
+<div class="login-box">
+
+    <h2>Вхід в акаунт</h2>
+
+    <form>
+
+        <div class="input-box">
+            <label>Email</label>
+            <input type="email" placeholder="Введіть email" required>
+        </div>
+
+        <div class="input-box">
+            <label>Пароль</label>
+            <input type="password" placeholder="Пароль не забудь">
+        </div>
+
+        <div class="options">
+            <label>
+               
+            </label>
+
+            <a href="#">Забули пароль?</a>
+        </div>
+
+        <button class="btn">Увійти</button>
+
+    </form>
+
+    <div class="register">
+        Немає акаунта?
+        <a href="#">Реєстрація</a>
+    </div>
+
+</div>
+<br>
+<footer>
+    <p>мемчікі</p>
+    <img src="https://tse1.explicit.bing.net/th/id/OIP.ajs2B_2jaxph1LZp-HVp0QAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+    
+</footer>
+</body>
+</html>

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mountain Hiking Guide</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      background:#071a24;
+      color:#fff;
+      font-family:'Inter', sans-serif;
+      overflow-x:hidden;
+    }
+
+    img{
+      width:100%;
+      display:block;
+    }
+
+    a{
+      text-decoration:none;
+      color:inherit;
+    }
+
+    .hero{
+      height:100vh;
+      position:relative;
+      background:
+        linear-gradient(to bottom, rgba(0,0,0,0.35), rgba(0,0,0,0.15)),
+        url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1974&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:0 10%;
+    }
+
+    .hero-content{
+      max-width:760px;
+      position:relative;
+      z-index:2;
+    }
+
+    .subheading{
+      color:#f4c84a;
+      text-transform:uppercase;
+      letter-spacing:4px;
+      font-size:12px;
+      margin-bottom:25px;
+      display:flex;
+      align-items:center;
+      gap:12px;
+    }
+
+    .subheading::before{
+      content:'';
+      width:40px;
+      height:2px;
+      background:#f4c84a;
+      display:block;
+    }
+
+    .hero h1{
+      font-family:'Playfair Display', serif;
+      font-size:clamp(3rem, 7vw, 6rem);
+      line-height:1.05;
+      font-weight:600;
+      margin-bottom:40px;
+    }
+
+    .scroll{
+      font-size:13px;
+      opacity:0.85;
+      display:flex;
+      align-items:center;
+      gap:10px;
+      letter-spacing:1px;
+    }
+
+    .scroll span{
+      font-size:20px;
+      animation:float 1.6s infinite ease-in-out;
+    }
+
+    @keyframes float{
+      0%,100%{
+        transform:translateY(0);
+      }
+      50%{
+        transform:translateY(6px);
+      }
+    }
+
+    .section{
+      position:relative;
+      margin-top:-120px;
+      padding-bottom:120px;
+    }
+
+    .card{
+      width:min(1100px, 90%);
+      margin:auto;
+      display:grid;
+      grid-template-columns:1.1fr 0.9fr;
+      background:rgba(3,17,27,0.92);
+      border:2px solid #f4c84a;
+      backdrop-filter:blur(8px);
+    }
+
+    .card-left{
+      padding:90px 70px;
+      position:relative;
+    }
+
+    .number{
+      position:absolute;
+      top:40px;
+      left:40px;
+      font-size:140px;
+      font-weight:700;
+      color:rgba(255,255,255,0.06);
+      line-height:1;
+    }
+
+    .mini-title{
+      color:#f4c84a;
+      text-transform:uppercase;
+      letter-spacing:4px;
+      font-size:12px;
+      margin-bottom:20px;
+      position:relative;
+      z-index:2;
+    }
+
+    .card h2{
+      font-family:'Playfair Display', serif;
+      font-size:56px;
+      line-height:1.1;
+      margin-bottom:28px;
+      position:relative;
+      z-index:2;
+    }
+
+    .card p{
+      color:rgba(255,255,255,0.82);
+      line-height:1.9;
+      max-width:520px;
+      margin-bottom:35px;
+      position:relative;
+      z-index:2;
+    }
+
+    .read-more{
+      color:#f4c84a;
+      font-weight:600;
+      letter-spacing:1px;
+      display:inline-flex;
+      align-items:center;
+      gap:12px;
+      transition:0.3s;
+    }
+
+    .read-more:hover{
+      transform:translateX(6px);
+    }
+
+    .card-right{
+      min-height:650px;
+      overflow:hidden;
+    }
+
+    .card-right img{
+      height:100%;
+      object-fit:cover;
+    }
+
+    @media(max-width:900px){
+
+      .hero{
+        padding:0 7%;
+      }
+
+      .card{
+        grid-template-columns:1fr;
+      }
+
+      .card-right{
+        min-height:420px;
+      }
+
+      .card-left{
+        padding:80px 40px;
+      }
+
+      .card h2{
+        font-size:42px;
+      }
+
+      .number{
+        font-size:100px;
+      }
+    }
+
+    @media(max-width:600px){
+
+      .hero h1{
+        font-size:52px;
+      }
+
+      .card h2{
+        font-size:34px;
+      }
+
+      .card-left{
+        padding:70px 28px;
+      }
+
+      .number{
+        left:20px;
+        top:25px;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <div class="hero-content">
+
+      <div class="subheading">
+        A Hiking Guide
+      </div>
+
+      <h1>
+        Be Prepared For The Mountains And Beyond!
+      </h1>
+
+      <div class="scroll">
+        scroll down <span>↓</span>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section">
+
+    <div class="card">
+
+      <div class="card-left">
+
+        <div class="number">01</div>
+
+        <div class="mini-title">
+          Get Started
+        </div>
+
+        <h2>
+          What level of hiker are you?
+        </h2>
+
+        <p>
+          Determining what level of hiker you are can be an important tool when planning future hikes.
+          This hiking level guide will help you plan hikes according to different hike ratings set by
+          various websites like All Trails and Modern Hiker.
+        </p>
+
+        <a href="#" class="read-more">
+          read more →
+        </a>
+
+      </div>
+
+      <div class="card-right">
+        <img src="https://images.unsplash.com/photo-1501554728187-ce583db33af7?q=80&w=1974&auto=format&fit=crop" alt="Hiker">
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+</html>

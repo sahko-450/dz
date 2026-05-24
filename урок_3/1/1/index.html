@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Магазин — Вхід та Реєстрація</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background: linear-gradient(135deg,#4f46e5,#9333ea);
+    }
+
+    .container{
+      width:900px;
+      height:550px;
+      background:white;
+      border-radius:20px;
+      overflow:hidden;
+      display:flex;
+      box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    .left{
+      width:50%;
+      background:url('https://images.unsplash.com/photo-1512436991641-6745cdb1723f?q=80&w=1200') center/cover;
+      position:relative;
+    }
+
+    .left::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:rgba(0,0,0,0.4);
+    }
+
+    .left-text{
+      position:absolute;
+      color:white;
+      z-index:2;
+      bottom:40px;
+      left:30px;
+    }
+
+    .left-text h1{
+      font-size:38px;
+      margin-bottom:10px;
+    }
+
+    .right{
+      width:50%;
+      padding:40px;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+    }
+
+    .tabs{
+      display:flex;
+      margin-bottom:30px;
+      border-bottom:2px solid #eee;
+    }
+
+    .tabs button{
+      flex:1;
+      padding:15px;
+      border:none;
+      background:none;
+      cursor:pointer;
+      font-size:18px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .tabs button.active{
+      color:#4f46e5;
+      border-bottom:3px solid #4f46e5;
+    }
+
+    form{
+      display:flex;
+      flex-direction:column;
+      gap:18px;
+    }
+
+    input{
+      padding:14px;
+      border:1px solid #ccc;
+      border-radius:10px;
+      font-size:16px;
+      transition:0.3s;
+    }
+
+    input:focus{
+      border-color:#4f46e5;
+      outline:none;
+      box-shadow:0 0 5px rgba(79,70,229,0.5);
+    }
+
+    .btn{
+      padding:14px;
+      border:none;
+      border-radius:10px;
+      background:#4f46e5;
+      color:white;
+      font-size:17px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#372fcf;
+    }
+
+    .hidden{
+      display:none;
+    }
+
+    .text{
+      text-align:center;
+      margin-top:15px;
+      color:#777;
+    }
+
+    @media(max-width:900px){
+      .container{
+        width:95%;
+        height:auto;
+        flex-direction:column;
+      }
+
+      .left{
+        width:100%;
+        height:220px;
+      }
+
+      .right{
+        width:100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="left">
+      <div class="left-text">
+        <h1>MyShop</h1>
+        <p>Стильний онлайн магазин</p>
+      </div>
+    </div>
+
+    <div class="right">
+
+      <div class="tabs">
+        <button class="active" onclick="showLogin()">Вхід</button>
+        <button onclick="showRegister()">Реєстрація</button>
+      </div>
+
+      <!-- Форма входу -->
+      <form id="loginForm">
+        <input type="email" placeholder="Email" required>
+        <input type="password" placeholder="Пароль" required>
+
+        <button class="btn">Увійти</button>
+
+        <div class="text">
+          Забули пароль?
+        </div>
+      </form>
+
+      <!-- Форма реєстрації -->
+      <form id="registerForm" class="hidden">
+        <input type="text" placeholder="Ім’я" required>
+        <input type="email" placeholder="Email" required>
+        <input type="password" placeholder="Пароль" required>
+        <input type="password" placeholder="Підтвердіть пароль" required>
+
+        <button class="btn">Зареєструватися</button>
+
+        <div class="text">
+          Створіть новий акаунт
+        </div>
+      </form>
+
+    </div>
+
+  </div>
+
+  <script>
+    const loginForm = document.getElementById("loginForm");
+    const registerForm = document.getElementById("registerForm");
+    const buttons = document.querySelectorAll(".tabs button");
+
+    function showLogin(){
+      loginForm.classList.remove("hidden");
+      registerForm.classList.add("hidden");
+
+      buttons[0].classList.add("active");
+      buttons[1].classList.remove("active");
+    }
+
+    function showRegister(){
+      registerForm.classList.remove("hidden");
+      loginForm.classList.add("hidden");
+
+      buttons[1].classList.add("active");
+      buttons[0].classList.remove("active");
+    }
+  </script>
+
+</body>
+</html>

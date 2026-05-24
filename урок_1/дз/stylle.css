@@ -1,0 +1,67 @@
+/* Файл: stylle.css */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #a8be4f;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #1e3a8a;
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #475569;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+h3, h4, h5, h6 {
+    color: #0f172a;
+    margin-top: 30px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 15px auto;
+}
+
+img {
+    border-radius: 12px;
+    margin-top: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #1d4ed8;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+    transform: scale(1.05);
+}

@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MoGo</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Montserrat:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Montserrat", sans-serif;
+        background: #fff;
+        color: #333;
+      }
+
+      .container {
+        width: 1200px;
+        max-width: 90%;
+        margin: auto;
+      }
+
+      /* HEADER */
+
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 30px 0;
+      }
+
+      .logo {
+        font-size: 32px;
+        font-weight: 700;
+        color: #95e1d3;
+      }
+
+      nav {
+        display: flex;
+        gap: 35px;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: #b5b5b5;
+        font-size: 13px;
+        font-weight: 500;
+        transition: 0.3s;
+        position: relative;
+      }
+
+      nav a:hover {
+        color: #f38181;
+      }
+
+      nav a.active {
+        color: #f38181;
+      }
+
+      nav a.active::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -8px;
+        width: 100%;
+        height: 2px;
+        background: #f38181;
+      }
+
+      /* SECTION TITLE */
+
+      .section-title {
+        text-align: center;
+        margin-top: 70px;
+      }
+
+      .section-title span {
+        font-family: "Kaushan Script", cursive;
+        font-size: 28px;
+        color: #333;
+      }
+
+      .section-title h2 {
+        margin-top: 15px;
+        font-size: 34px;
+        font-weight: 700;
+        text-transform: uppercase;
+      }
+
+      .line {
+        width: 60px;
+        height: 3px;
+        background: #f38181;
+        margin: 30px auto;
+      }
+
+      /* SERVICES */
+
+      .services {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 60px 40px;
+        margin-top: 70px;
+      }
+
+      .service {
+        display: flex;
+        gap: 20px;
+      }
+
+      .icon {
+        min-width: 40px;
+        height: 40px;
+        border: 2px solid #95e1d3;
+        border-radius: 8px;
+      }
+
+      .service h3 {
+        font-size: 14px;
+        text-transform: uppercase;
+        margin-bottom: 12px;
+        font-weight: 600;
+      }
+
+      .service p {
+        color: #999;
+        line-height: 1.7;
+        font-size: 14px;
+      }
+
+     p {
+        color: #999;
+        line-height: 1.7;
+        font-size: 14px;
+        text-align: center;
+      }
+
+      /* TEAM */
+
+      .team-section {
+        margin-top: 120px;
+        text-align: center;
+      }
+
+      .team-text {
+        max-width: 850px;
+        margin: 0 auto 70px;
+        color: #999;
+        line-height: 1.8;
+        font-size: 15px;
+      }
+
+      .team {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+      }
+
+      .card img {
+        width: 100%;
+        height: 470px;
+        object-fit: cover;
+        display: block;
+      }
+
+      .card h4 {
+        margin-top: 25px;
+        font-size: 14px;
+        text-transform: uppercase;
+        font-weight: 600;
+      }
+
+      .card span {
+        display: block;
+        margin-top: 8px;
+        color: #b5b5b5;
+        font-style: italic;
+        font-size: 14px;
+        font-weight: 300;
+      }
+
+      /* FOOTER */
+
+      footer {
+        margin-top: 80px;
+        border-top: 1px solid #eee;
+        padding: 25px 0;
+      }
+
+      .footer-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+
+      .footer-content p {
+        color: #999;
+        font-size: 14px;
+      }
+
+      .subscribe {
+        display: flex;
+      }
+
+      .subscribe input {
+        width: 230px;
+        padding: 14px;
+        border: 1px solid #ddd;
+        outline: none;
+        font-size: 14px;
+      }
+
+      .subscribe button {
+        border: none;
+        background: #95e1d3;
+        color: #fff;
+        padding: 14px 30px;
+        cursor: pointer;
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: 12px;
+      }
+
+      /* RESPONSIVE */
+
+      @media (max-width: 900px) {
+        .services {
+          grid-template-columns: 1fr;
+        }
+
+        .team {
+          grid-template-columns: 1fr;
+        }
+
+        header {
+          flex-direction: column;
+          gap: 25px;
+        }
+
+        nav {
+          flex-wrap: wrap;
+          justify-content: center;
+        }
+
+        .footer-content {
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="logo">MoGo</div>
+
+        <nav>
+          <a href="#" class="active">ABOUT</a>
+          <a href="#">SERVICE</a>
+          <a href="#">WORK</a>
+          <a href="#">BLOG</a>
+          <a href="#">CONTACT</a>
+        </nav>
+      </header>
+
+      <!-- SERVICES -->
+
+      <section>
+        <div class="section-title">
+          <span>We work with</span>
+          <h2>Amazing Services</h2>
+          <div class="line"></div>
+        </div>
+
+        <div class="services">
+          <div class="service">
+            <div class="icon"></div>
+
+            <div>
+              <h3>Photography</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                eiusmod tempor.
+              </p>
+            </div>
+          </div>
+
+          <div class="service">
+            <div class="icon"></div>
+
+            <div>
+              <h3>Photography</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                eiusmod tempor.
+              </p>
+            </div>
+          </div>
+
+          <div class="service">
+            <div class="icon"></div>
+
+            <div>
+              <h3>Photography</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                eiusmod tempor.
+              </p>
+            </div>
+          </div>
+
+          <div class="service">
+            <div class="icon"></div>
+
+            <div>
+              <h3>Photography</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                eiusmod tempor.
+              </p>
+            </div>
+          </div>
+
+          <div class="service">
+            <div class="icon"></div>
+
+            <div>
+              <h3>Photography</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                eiusmod tempor.
+              </p>
+            </div>
+          </div>
+
+          <div class="service">
+            <div class="icon"></div>
+
+            <div>
+              <h3>Photography</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                eiusmod tempor.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TEAM -->
+
+
+
+        <div class="section-title">
+          <span>We work with</span>
+          <h2>Meet our team</h2>
+          <div class="line"></div>
+        </div>
+
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores dolor earum provident odio perferendis dolorum hic maxime inventore iusto soluta numquam nisi voluptatem enim modi reprehenderit, ipsam ducimus vel architecto.</p>
+           
+
+        <div class="team">
+          <div class="card">
+            <img src="img/first-man 1.png" alt="" />
+            <h4>Matthew Dix</h4>
+            <span>Graphic Design</span>
+          </div>
+
+          <div class="card">
+            <img src="img/second-man 1.png" alt="" />
+            <h4>Christopher Campbell</h4>
+            <span>Branding/UX Design</span>
+          </div>
+
+          <div class="card">
+            <img src="img/third-man 1.png" alt="" />
+            <h4>Michael Fertig</h4>
+            <span>Developer</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+
+      <footer>
+        <div class="footer-content">
+          <p>© 2026 MoGo free PSD template by Laaqiq</p>
+          <p>пасхалка</p>
+
+          <div class="subscribe">
+            <input type="email" placeholder="Your Email..." />
+            <button>Subscribe</button>
+          </div>
+        </div>
+      </footer>
+    </div>
+</body>
+</html>

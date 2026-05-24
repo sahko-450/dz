@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Форма замовлення</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:Arial, sans-serif;
+    }
+
+    body{
+        background:linear-gradient(135deg,#4f46e5,#7c3aed);
+        height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .order-box{
+        width:420px;
+        background:#fff;
+        padding:35px;
+        border-radius:20px;
+        box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    .order-box h2{
+        text-align:center;
+        margin-bottom:25px;
+        color:#333;
+    }
+
+    .input-box{
+        margin-bottom:18px;
+    }
+
+    .input-box label{
+        display:block;
+        margin-bottom:8px;
+        color:#555;
+        font-weight:bold;
+    }
+
+    .input-box input,
+    .input-box select,
+    .input-box textarea{
+        width:100%;
+        padding:13px;
+        border:1px solid #ccc;
+        border-radius:10px;
+        font-size:15px;
+        transition:0.3s;
+    }
+
+    .input-box input:focus,
+    .input-box select:focus,
+    .input-box textarea:focus{
+        border-color:#4f46e5;
+        outline:none;
+        box-shadow:0 0 6px rgba(79,70,229,0.4);
+    }
+
+    textarea{
+        resize:none;
+        height:90px;
+    }
+
+    .btn{
+        width:100%;
+        padding:14px;
+        border:none;
+        border-radius:10px;
+        background:#4f46e5;
+        color:#fff;
+        font-size:17px;
+        cursor:pointer;
+        transition:0.3s;
+    }
+
+    .btn:hover{
+        background:#372fcf;
+    }
+
+    .price{
+        text-align:right;
+        margin-bottom:20px;
+        font-size:18px;
+        font-weight:bold;
+        color:#4f46e5;
+    }
+    img {
+    position: absolute;
+    right: 0;
+    width: 700px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+}
+    .order-box{
+        align-items: center;
+        justify-content: center;
+       
+    }
+</style>
+</head>
+<body>
+<header>
+<div class="order-box">
+
+    <h2>Оформлення замовлення</h2>
+
+    <form>
+
+        <div class="input-box">
+            <label>Ваше ім’я</label>
+            <input type="text" placeholder="Введіть ім’я" required>
+        </div>
+
+        <div class="input-box">
+            <label>Номер телефону</label>
+            <input type="tel" placeholder="+380..." required>
+        </div>
+
+        <div class="input-box">
+            <label>Товар</label>
+            <select>
+                <option>Навушники</option>
+                <option>Смартфон</option>
+                <option>Ноутбук</option>
+                <option>Клавіатура</option>
+            </select>
+        </div>
+
+        <div class="input-box">
+            <label>Кількість</label>
+            <input type="number" value="1" min="1">
+        </div>
+
+        <div class="input-box">
+            <label>Адреса доставки</label>
+            <textarea placeholder="Введіть адресу"></textarea>
+        </div>
+
+        <div class="price">
+            Сума: 2999 грн
+        </div>
+
+        <button class="btn">Підтвердити замовлення</button>
+
+    </form>
+    </header>
+    <footer>
+        
+<img src="ChatGPT Image 17 трав. 2026 р., 20_08_05 (1).png" alt="">
+</footer>
+</div>
+
+</body>
+</html>
